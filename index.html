@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto 1</title>
+</head>
+<body>
+    <h1 id="inicio">HTML, o que?, o que come?, onde vive?</h1>
+    <hr>
+
+    <p>Nesse blog vamos entender um pouco mais sobre HTML e algumas tags que forma ensiandas e usadadas no curso de HTML da <a href="https://www.dio.me/">DIO</a></p>
+    <h2 id="sumario">Sumário:</h2>
+    <ol>
+        <li><a href="#html">O que o HTML?</a></li>
+        <li><a href="#tag">O que são as tags?</a></li>
+        <li><a href="#atributos">O que são os Atributos de uma tag</a></li>
+        <li><a href="#h&p">Headers e Paragrfos</a></li>
+        <li><a href="#formatacao">Tags de formatação</a></li>
+        <li><a href="#lista">Listas</a></li>
+            <ul>
+                <li><a href="#ord">Listas Ordenadas</a></li>
+                <li><a href="#n_ord">Listas não Ordenasdas</a></li>
+            </ul>
+        <li><a href="#in">Inputs</a></li>
+        <li><a href="#img">Imagens</a></li>
+        <li><a href="#citacoes">Citações</a></li>
+        <li><a href="#links">Hyperlinks</a></li>
+        <li><a href="#refs">Referências</a></li>
+    </ol>
+    <hr>
+
+        <h2 id="html"><a href="#sumario">1. O que o HTML?</a></h2>
+        <p>
+            O tal do <strong>HyperText Markup Language</strong> é a linguagem para criar o conteúdo de página nos navegadores
+            definindo textos, imagens, links, etc que os navegadores interpretam para exibir o site. 
+            <br>
+            <strong>Não é uma linguagem de programação</strong>, mas uma linguagem de marcação que usa <i>"tags"</i> 
+            para organizar e dar significado ao conteúdo
+            <br><br>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEc9A_S6BPxCDRp5WjMFEfXrpCu1ya2OO-Lw&s" width="100">
+            <br>
+            <sub>Um esqueleto de site por assim dizer</sub>
+        </p>
+
+        <h2 id="tag"><a href="#sumario">2. O que são as tags?</a></h2>
+        <p>
+            As tags são basicamente comandos especiais (Onde abre e fecha <strong>< ></strong>) que estruturam e organizam o conteúdo de uma página web.
+            dizendo ao navegador como exibir elemtnos como:
+        </p>
+        <ul>
+            <li>textos</li> 
+            <li>imagens</li> 
+            <li>links</li> 
+            <li>inputs</li>
+        </ul>
+        <p>e por ai vai.</p>
+
+        <h2 id="atributos"><a href="#sumario">3. O que são os Atributos de uma tag</a></h2>
+        <p>
+            Os atributos de uma tag são para dar propriedade para aquela tag por exemplos:
+        </p>
+        <ul>
+            <li>O atributo <strong>id=</strong> seria um identificador unico de tags</li>
+            <li>O atributo <strong>style=</strong> seria para estilizar o elemento como se fosse usar o CSS:</li>
+            <ul>
+                <li><h4 style="color: aqua;">Esse texto foi pintado com a tag de style</h4></li>
+            </ul>
+            <li>
+                O atributo <strong>href=</strong>, na tag <strong>&lt;a&gt;</strong> além de ser um atributo "privado para essa tag,
+                serve para referenciar links e Hyperlinks, como por exemplo a forma de se movimentar pelos tópico desse blog
+            </li>
+        </ul>
+
+        <h2 id="h&p"><a href="#sumario">4. Headers e Paragrfos</a></h2>
+        <p> 
+            As tags usadas para texto são as tags de <strong>&lt;h&gt;</strong> e as tags <strong>&lt;p&gt;</strong>.<br><br>
+            - Tags de <strong>&lt;h&gt;</strong>: são usadas para titulos e subtitulos de um html, indo de 1 a 6 e quanto menor o número,
+            maior o tamanho do titulos:
+        </p>
+
+        <h1>Isso é um Título h1</h1>
+        <h2>Isso é um Título h2</h2>
+        <h3>Isso é um Título h3</h3>
+        <h4>Isso é um Título h4</h4>
+        <h5>Isso é um Título h5</h5>
+        <h6>Isso é um Título h6</h6><br>
+
+        <p>
+            - Tags de <strong>&lt;p&gt;</strong> são usadas para textos e paragrafos:
+        </p>
+        <p>
+            Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum
+            has been the industry's standard dummy text ever since the 1500s, when an unknown printer
+            took a galley of type and scrambled it to make a type specimen book. It has survived not
+            only five centuries, but also the leap into electronic typesetting, remaining essentially
+            unchanged. It was popularised in the 1960s with the release of Letraset sheets containing
+            Lorem Ipsum passages, and more recently with desktop publishing software like Aldus
+            PageMaker including versions of Lorem Ipsum.
+        </p>
+
+        <h2 id="formatacao"><a href="#sumario">5. Tags de formatação</a></h2>
+        <p>
+            As tags de formatação servem para dar destaque e significado ao texto. Algumas bem comuns são:
+        </p>
+
+        <ul>
+            <li><strong>&lt;strong&gt;</strong> para deixar o texto em negrito/forte: <strong>texto forte</strong></li>
+            <li><strong>&lt;em&gt;</strong> para dar ênfase (itálico semântico): <em>texto com ênfase</em></li>
+            <li><strong>&lt;i&gt;</strong> itálico (mais visual): <i>texto em itálico</i></li>
+            <li><strong>&lt;u&gt;</strong> sublinhado: <u>texto sublinhado</u></li>
+            <li><strong>&lt;mark&gt;</strong> marca texto: <mark>texto marcado</mark></li>
+            <li><strong>&lt;small&gt;</strong> texto menor: <small>texto menor</small></li>
+            <li><strong>&lt;del&gt;</strong> texto “riscado” (removido): <del>texto removido</del></li>
+            <li><strong>&lt;sub&gt;</strong> e <strong>&lt;sup&gt;</strong> subscrito/sobrescrito: H<sub>2</sub>O e 10<sup>2</sup></li>
+            <li><strong>&lt;br&gt;</strong> quebra de linha<br>exemplo de quebra aqui</li>
+            <li><strong>&lt;hr&gt;</strong> linha horizontal</li>
+            <li><strong>&lt;font&gt;</strong> serve para udar a aprencia de um texo, ex:</li>
+                <font color="red" size="4" face="Arial">
+                    Texto em vermelho, maior e com fonte Arial
+                </font>
+            <li><strong></strong> indicar abreviações ou siglas, ex:</li>
+                <p>
+                    O <abbr title="HyperText Markup Language">HTML</abbr> é a base da web.
+                </p>
+
+        </ul>
+
+        <h2 id="lista"><a href="#sumario">6. Listas</a></h2>
+        <p>
+            Listas servem para organizar itens. As duas mais comuns são: <strong>ordenadas</strong> (com números) e
+            <strong>não ordenadas</strong> (com bolinhas).
+        </p>
+
+        <h3 id="ord"><a href="#sumario">6.1 - Listas Ordenadas</a></h3>
+        <p>Exemplo de lista ordenada com passos:</p>
+        <ol>
+            <li>Abrir o arquivo HTML</li>
+            <li>Escrever as tags</li>
+            <li>Salvar</li>
+            <li>Abrir no navegador</li>
+        </ol>
+
+        <h3 id="n_ord"><a href="#sumario">6.2 - Listas não Ordenasdas</a></h3>
+        <p>Exemplo de lista não ordenada com itens:</p>
+        <ul>
+            <li>Texto</li>
+            <li>Imagens</li>
+            <li>Links</li>
+            <li>Formulários</li>
+        </ul>
+
+        <h2 id="in"><a href="#sumario">7. Inputs</a></h2>
+        <p>
+            Inputs são campos de entrada usados em formulários. Eles permitem o usuário digitar, selecionar ou marcar algo.
+        </p>
+
+        <p>Exemplos básicos:</p>
+        <form>
+            <label for="nome">Nome:</label><br>
+            <input id="nome" type="text" placeholder="Digite seu nome"><br><br>
+
+            <label for="email">Email:</label><br>
+            <input id="email" type="email" placeholder="seuemail@exemplo.com"><br><br>
+
+            <label for="senha">Senha:</label><br>
+            <input id="senha" type="password" placeholder="••••••••"><br><br>
+
+            <label for="idade">Idade:</label><br>
+            <input id="idade" type="number" min="0" max="120" placeholder="18"><br><br>
+
+            <p>Escolha uma opção:</p>
+            <input id="op1" type="radio" name="opcao" value="1">
+            <label for="op1">Opção 1</label><br>
+
+            <input id="op2" type="radio" name="opcao" value="2">
+            <label for="op2">Opção 2</label><br><br>
+
+            <input id="termos" type="checkbox">
+            <label for="termos">Aceito os termos</label><br><br>
+
+            <input type="submit" value="Enviar">
+        </form>
+
+        <h2 id="img"><a href="#sumario">8. Imagens</a></h2>
+        <p>
+            A tag <strong>&lt;img&gt;</strong> serve para inserir imagens. Ela usa principalmente o atributo
+            <strong>src</strong> (origem da imagem) e é recomendado usar o atributo <strong>alt</strong> (texto alternativo).
+        </p>
+
+        <p>Exemplo:</p>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5tSZgFEbpvwlXFlsiY_cPs1M1NpWGQjGkQg&s" width="150" alt="Mr. Arara">
+        <p>
+            Você também pode controlar tamanho com atributo <strong>width</strong>
+        </p>
+
+        <h2 id="citacoes"><a href="#sumario">9. Citações</a></h2>
+        <p>
+            Para citações, você pode usar a tag <strong>&lt;blockquote&gt;</strong>
+        </p>
+
+        <p>Exemplo com <strong>&lt;blockquote&gt;</strong>:</p>
+        <blockquote>
+            <i>"Mente vazia é oficina do JS"</i>
+        </blockquote>
+
+        <h2 id="links"><a href="#sumario">10. Hyperlinks</a></h2>
+        <p>
+            Hyperlinks são criados com a tag <strong>&lt;a&gt;</strong>. Eles podem levar para:
+        </p>
+        <ul>
+            <li><strong>Outros sites</strong> (link externo)</li>
+            <li><strong>Outras páginas</strong> do seu projeto</li>
+            <li><strong>Uma parte da mesma página</strong></li>
+        </ul>
+
+        <p>Exemplos:</p>
+        <ul>
+            <li>Link externo: <a href="https://www.dio.me/" target="_blank">DIO (abre em outra aba)</a><sub>com o atributo target pode decifdir se vai abrir em outra aba ou na mesma</sub></li>
+            <li>Outras páginas: <a href="./pug.html">Página surpresa</a></li>
+            <li>Âncora interna: <a href="#inicio">Voltar para o início</a></li>
+        </ul>
+
+        <h2 id="refs"><a href="#sumario">11. Referências</a></h2>
+        <ol>
+            <li><a href="https://www.w3schools.com/html/default.asp">W3School</a></li>
+            <li><a href="https://web.dio.me/track/facf3f2a-4c2d-4250-be5b-93bb4d12995e">DIO - Curso de HTML</a></li>
+            <li><a href="https://www.youtube.com/watch?v=5Hn58p-hYC0">Tiger Codes - YouTube</a></li>
+        </ol>
+
+    <hr>
+    <p>Lembre-se caros leitores, nunca deixem de aprender afinal:</p>
+    <blockquote>
+        <i>"A educação é o caminho mais rápido para obter conhecimento."</i>
+        <h5>Aristoteles - 384 a.C - 322 a.C</h5>
+        <img src="https://www.percepolegatto.com.br/wp-content/uploads/2012/09/Arist%C3%B3teles-1.jpg" width="150" alt="Foto de Aristóteles">
+    </blockquote>
+
+    <small><a href="#inicio">Voltar para o começo</a></small>
+   
+</body>
+</html>
